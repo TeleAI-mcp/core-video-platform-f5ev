@@ -1,2 +1,3 @@
-# core-video-platform-f5ev
-A video hosting platform for modern development workflows
+# Core Video Platform F5Ev
+
+A video hosting platform for modern development workflows.
